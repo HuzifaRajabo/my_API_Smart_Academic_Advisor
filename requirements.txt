@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai
+transformers
+torch
+scikit-learn
+numpy
+python-docx
+pymupdf
